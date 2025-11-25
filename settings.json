@@ -1,0 +1,296 @@
+{
+  "security.workspace.trust.untrustedFiles": "open",
+  "editor.minimap.enabled": false,
+  "symbols.hidesExplorerArrows": false,
+  "editor.fontFamily": "JetBrains Mono",
+  "editor.fontLigatures": true,
+  "editor.fontSize": 15,
+  "material-icon-theme.files.associations": {
+    "*.module.ts": "nest",
+    "*.model.ts": "nest",
+    "*.guard.ts": "typescript",
+    "*.spec.ts": "test-ts",
+    "*.e2e-spec.ts": "test-ts",
+    "*.mock.ts": "test-ts",
+    "vitest.config.e2e.ts": "vitest",
+    ".env.development.local": "gear",
+    ".env.test.local": "gear",
+    ".env.local": "gear",
+    ".env.example": "gear",
+    "setup-e2e.ts": "vite"
+  },
+  "symbols.files.associations": {
+    "*.module.ts": "nest",
+    "*.controller.ts": "nest-controller",
+    "*.service.ts": "nest-service",
+    "*.guard.ts": "nest-guard",
+    "*.middleware.ts": "nest-middleware",
+    "*.repository.ts": "nest-decorator",
+    "*.decorator.ts": "nest-decorator",
+  },
+  "material-icon-theme.languages.customClones": [
+    {
+      "name": "nest-models",
+      "base": "nest",
+      "color": "orange-700",
+      "fileExtensions": [
+        "provider.ts"
+      ],
+    },
+    {
+      "name": "dtos",
+      "base": "typescript",
+      "color": "indigo-600",
+      "fileExtensions": [
+        "dto.ts"
+      ],
+    }
+  ],
+  "material-icon-theme.folders.customClones": [
+    {
+      "base": "class",
+      "color": "amber-600",
+      "folderNames": [
+        "dto",
+        "dtos"
+      ],
+      "name": "folder-dto"
+    },
+  ],
+  "material-icon-theme.folders.associations": {
+    "mongoose": "seeders",
+  },
+  "editor.lineHeight": 1.8,
+  "editor.renderLineHighlight": "gutter",
+  "javascript.suggest.autoImports": true,
+  "extensions.ignoreRecommendations": true,
+  "typescript.tsserver.log": "off",
+  "editor.stickyScroll.enabled": false,
+  "workbench.tree.enableStickyScroll": false,
+  "files.associations": {
+    ".env.*": "dotenv",
+    ".prettierrc": "json",
+    "*.css": "css",
+    ".dev.vars": "dotenv"
+  },
+  "editor.rulers": [
+    100
+  ],
+  "editor.scrollbar.vertical": "hidden",
+  "editor.scrollbar.horizontal": "hidden",
+  "workbench.editor.enablePreviewFromQuickOpen": false,
+  "workbench.editor.enablePreview": true,
+  "typescript.suggest.autoImports": true,
+  "typescript.preferences.preferTypeOnlyAutoImports": false,
+  "terminal.integrated.env.osx": {
+    "FIG_NEW_SESSION": "1"
+  },
+  "workbench.editor.labelFormat": "short",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "mdx": "javascriptreact"
+  },
+  "emmet.syntaxProfiles": {
+    "javascript": "jsx",
+    "mdx": "jsx"
+  },
+  "editor.semanticHighlighting.enabled": false,
+  "workbench.productIconTheme": "fluent-icons",
+  "gitlens.codeLens.authors.enabled": false,
+  "editor.tabSize": 2,
+  "terminal.integrated.gpuAcceleration": "on",
+  "terminal.integrated.defaultProfile.osx": "fish",
+  "[jsonc]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "git.openRepositoryInParentFolders": "always",
+  "[javascript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "editor.hideCursorInOverviewRuler": true,
+  "editor.suggestSelection": "first",
+  "explorer.confirmDelete": false,
+  "gitlens.codeLens.recentChange.enabled": false,
+  "terminal.integrated.showExitAlert": false,
+  "window.titleBarStyle": "native",
+  "window.title": "</>",
+  "apc.electron": {
+    "titleBarStyle": "hidden",
+  },
+  "apc.stylesheet": {
+    ".title-label > h2": "display: none",
+    ".editor-actions": "display: none",
+    ".nosidebar .inline-tabs-placeholder": "width: 75px",
+    ".pane-header": "padding: 0 8px",
+    ".pane-body": "padding: 8px",
+    ".split-view-view:first-child .pane-header": "display: none !important;",
+    ".monaco-list-row": "border-radius: 4px;",
+    ".monaco-workbench .monaco-list:not(.element-focused):focus:before": "display: none;"
+  },
+  "console-ninja.featureSet": "Community",
+  "workbench.editor.empty.hint": "hidden",
+  "update.showReleaseNotes": false,
+  "security.promptForLocalFileProtocolHandling": false,
+  "apc.header": {
+    "height": 36
+  },
+  "apc.sidebar.titlebar": {
+    "height": 37
+  },
+  "apc.sidebar.filelist": {
+    "margin": "0px 0px 0px -8px"
+  },
+  "apc.statusBar": {
+    "position": "editor-bottom",
+    "height": 20,
+    "fontSize": 14
+  },
+  "apc.listRow": {
+    "height": 30
+  },
+  "eslint.enable": true,
+  "notebook.defaultFormatter": "rvest.vs-code-prettier-eslint",
+  "editor.acceptSuggestionOnCommitCharacter": false,
+  "explorer.compactFolders": false,
+  "git.enableSmartCommit": true,
+  "editor.accessibilitySupport": "off",
+  "explorer.confirmDragAndDrop": false,
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.fontFamily": "JetBrainsMono Nerd Font",
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "always",
+    "source.fixAll.eslint": "explicit",
+    "source.organizeImports.biome": "explicit"
+  },
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "graphql"
+  ],
+  "window.commandCenter": false,
+  "window.menuBarVisibility": "hidden",
+  "material-icon-theme.activeIconPack": "nest",
+  "explorer.fileNesting.enabled": true,
+  "window.zoomLevel": -1,
+  "editor.cursorBlinking": "smooth",
+  "editor.cursorSmoothCaretAnimation": "on",
+  "prettier.semi": false,
+  "prettier.singleQuote": true,
+  "editor.formatOnSave": true,
+  "explorer.sortOrder": "foldersNestsFiles",
+  "explorer.fileNesting.patterns": {
+    "*.ts": "${capture}.js",
+    "*.js": "${capture}.js.map, ${capture}.min.js, ${capture}.d.ts",
+    "*.jsx": "${capture}.js",
+    "*.tsx": "${capture}.ts",
+    "tsconfig.json": "tsconfig.*.json",
+    "package.json": ".eslint*, .prettier*, biome*, eslint.config*, prettier*, tsconfig*, vite*, pnpm-*, bun.lockb, nest*, package-lock*",
+    "tailwind.config.*": "tailwind.config*, postcss.config*",
+    ".env.local": ".env*",
+    ".env": ".env*",
+    "*.sqlite": "${capture}.${extname}-*",
+    "*.db": "${capture}.${extname}-*",
+    "*.sqlite3": "${capture}.${extname}-*",
+    "*.db3": "${capture}.${extname}-*",
+    "*.sdb": "${capture}.${extname}-*",
+    "*.s3db": "${capture}.${extname}-*"
+  },
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "[javascriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[prisma]": {
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "Prisma.prisma"
+  },
+  "[csharp]": {
+    "editor.formatOnSave": true
+  },
+  "biome.enabled": true,
+  "files.eol": "\n",
+  "git.autofetch": true,
+  "eslint.rules.customizations": [],
+  "typescript.updateImportsOnFileMove.enabled": "always",
+  "workbench.activityBar.iconClickBehavior": "focus",
+  "workbench.tree.indent": 15,
+  "terminal.integrated.env.windows": {},
+  "files.autoSave": "afterDelay",
+  "workbench.colorCustomizations": {
+    // "[Min Dark]": {
+    //   "sideBar.background": "#101012",
+    //   "editor.background": "#191919",
+    //   "statusBar.background": "#171717",
+    //   "activityBar.background": "#1E1F22",
+    //   "tab.inactiveBackground": "#1A1B1D",
+    //   "titleBar.activeBackground": "#171717",
+    //   "editorGroupHeader.tabsBackground": "#171717"
+    // },
+    "[Min Dark]": {
+      "sideBar.background": "#101012",
+      "editor.background": "#101012",
+      "statusBar.background": "#101012",
+      "activityBar.background": "#101012",
+      "tab.inactiveBackground": "#101012",
+      "titleBar.activeBackground": "#101012",
+      "editorGroupHeader.tabsBackground": "#101012",
+    }
+  },
+  "editor.wordWrapColumn": 100,
+  "editor.wordWrap": "on",
+  "workbench.settings.applyToAllProfiles": [
+    "editor.wordWrapColumn"
+  ],
+  "liveServer.settings.donotVerifyTags": true,
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "workbench.colorTheme": "Omni",
+  "liveServer.settings.port": 0,
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "terminal.integrated.env.linux": {},
+  "workbench.statusBar.visible": false,
+  "tailwindCSS.experimental.classRegex": [
+    [
+      "tv\\(([^)]*)\\)",
+      "[\"'`]([^\"'`]*).*?[\"'`]"
+    ],
+    "class:\\s*?[\"'`]([^\"'`]*).*?,"
+  ],
+  "editor.parameterHints.enabled": false,
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "scope": "keyword.other.dotenv",
+        "settings": {
+          "foreground": "#FF000000"
+        }
+      }
+    ]
+  },
+  "gitlens.advanced.messages": {
+    "suppressIntegrationRequestTimedOutWarning": true
+  },
+  "liveServer.settings.donotShowInfoMsg": true,
+  "workbench.preferredDarkColorTheme": "Min Dark",
+  "workbench.layoutControl.enabled": false,
+  "window.autoDetectColorScheme": true,
+  "workbench.preferredLightColorTheme": "Vesper",
+  "telemetry.enableTelemetry": false,
+  "telemetry.enableCrashReporter": false,
+  "notebook.formatOnSave.enabled": true,
+  "workbench.iconTheme": "symbols",
+  "workbench.sideBar.location": "right",
+  "terminal.explorerKind": "external",
+  "git.mergeEditor": true,
+  "window.customTitleBarVisibility": "auto",
+  "database-client.autoSync": true,
+  "terminal.integrated.tabs.enabled": false,
+  "window.density.editorTabHeight": "compact",
+}
