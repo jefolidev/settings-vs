@@ -25,6 +25,7 @@
     "*.service.ts": "nest-service",
     "*.guard.ts": "nest-guard",
     "*.middleware.ts": "nest-middleware",
+    "*.e2e-spec.ts": "nest-service",
     "*.repository.ts": "nest-decorator",
     "*.decorator.ts": "nest-decorator",
   },
@@ -112,42 +113,41 @@
   "explorer.confirmDelete": false,
   "gitlens.codeLens.recentChange.enabled": false,
   "terminal.integrated.showExitAlert": false,
-  "window.titleBarStyle": "native",
-  "window.title": "</>",
-  "apc.electron": {
-    "titleBarStyle": "hidden",
-  },
-  "apc.stylesheet": {
-    ".title-label > h2": "display: none",
-    ".editor-actions": "display: none",
-    ".nosidebar .inline-tabs-placeholder": "width: 75px",
-    ".pane-header": "padding: 0 8px",
-    ".pane-body": "padding: 8px",
-    ".split-view-view:first-child .pane-header": "display: none !important;",
-    ".monaco-list-row": "border-radius: 4px;",
-    ".monaco-workbench .monaco-list:not(.element-focused):focus:before": "display: none;"
-  },
+  "window.titleBarStyle": "custom",
+  // "apc.electron": {
+  //   "titleBarStyle": "hidden",
+  // },
+  // "apc.stylesheet": {
+  //   ".title-label > h2": "display: none",
+  //   ".editor-actions": "display: none",
+  //   ".nosidebar .inline-tabs-placeholder": "width: 75px",
+  //   ".pane-header": "padding: 0 8px",
+  //   ".pane-body": "padding: 8px",
+  //   ".split-view-view:first-child .pane-header": "display: none !important;",
+  //   ".monaco-list-row": "border-radius: 4px;",
+  //   ".monaco-workbench .monaco-list:not(.element-focused):focus:before": "display: none;"
+  // },
   "console-ninja.featureSet": "Community",
   "workbench.editor.empty.hint": "hidden",
   "update.showReleaseNotes": false,
   "security.promptForLocalFileProtocolHandling": false,
-  "apc.header": {
-    "height": 36
-  },
-  "apc.sidebar.titlebar": {
-    "height": 37
-  },
-  "apc.sidebar.filelist": {
-    "margin": "0px 0px 0px -8px"
-  },
-  "apc.statusBar": {
-    "position": "editor-bottom",
-    "height": 20,
-    "fontSize": 14
-  },
-  "apc.listRow": {
-    "height": 30
-  },
+  // "apc.header": {
+  //   "height": 36
+  // },
+  // "apc.sidebar.titlebar": {
+  //   "height": 37
+  // },
+  // "apc.sidebar.filelist": {
+  //   "margin": "0px 0px 0px -8px"
+  // },
+  // "apc.statusBar": {
+  //   "position": "editor-bottom",
+  //   "height": 20,
+  //   "fontSize": 14
+  // },
+  // "apc.listRow": {
+  //   "height": 30
+  // },
   "eslint.enable": true,
   "notebook.defaultFormatter": "rvest.vs-code-prettier-eslint",
   "editor.acceptSuggestionOnCommitCharacter": false,
@@ -235,6 +235,8 @@
     "[Min Dark]": {
       "sideBar.background": "#101012",
       "editor.background": "#101012",
+      "panel.background": "#101012",
+      "pane-header.background": "#101012",
       "statusBar.background": "#101012",
       "activityBar.background": "#101012",
       "tab.inactiveBackground": "#101012",
@@ -278,7 +280,7 @@
     "suppressIntegrationRequestTimedOutWarning": true
   },
   "liveServer.settings.donotShowInfoMsg": true,
-  "workbench.preferredDarkColorTheme": "Min Dark",
+  "workbench.preferredDarkColorTheme": "Catppuccin Mocha",
   "workbench.layoutControl.enabled": false,
   "window.autoDetectColorScheme": true,
   "workbench.preferredLightColorTheme": "Vesper",
@@ -291,6 +293,34 @@
   "git.mergeEditor": true,
   "window.customTitleBarVisibility": "auto",
   "database-client.autoSync": true,
-  "terminal.integrated.tabs.enabled": false,
   "window.density.editorTabHeight": "compact",
+  "chat.tools.terminal.autoApprove": {
+    "/^mv \"/home/jefkjkk/Documentos/www/coding/work-projects/credit-card-app/src/components/card-auth-bottom-sheet/index\\.tsx\\.new\" \"/home/jefkjkk/Documentos/www/coding/work-projects/credit-card-app/src/components/card-auth-bottom-sheet/index\\.tsx\"$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^git add src/domain/organization/ src/infra/http/controllers/\\*organization\\* src/infra/http/controllers/dto/\\*organization\\* src/infra/http/presenters/organization-presenter\\.ts src/infra/http/http\\.module\\.ts$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^git add \\.$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "git commit": true,
+    "git add": true,
+    "npm run dev": true,
+    "/^docker exec fidelis-postgres psql -U postgres -d fidelis -c \"UPDATE cards SET password = '\\\\\\$2b\\\\\\$12\\\\\\$2fUNGvzlCJLYPpJhJhS4zOf5HZ3C3vEVp2q\\.cJfU27vR7tgPejN26' WHERE id = '92c55f8e-5d9d-43d0-8700-13c9208c4dd3';\"$/": {
+      "approve": true,
+      "matchCommandLine": true
+    },
+    "/^docker exec fidelis-postgres psql -U postgres -d fidelis -c \"UPDATE cards SET password = '\\\\\\$2b\\\\\\$12\\\\\\$H3ormCLEuuaM6ewmfsIvke1xQGVsp1PoqmsQDOQG1lU22s6yTE6fi' WHERE id = '92c55f8e-5d9d-43d0-8700-13c9208c4dd3';\"$/": {
+      "approve": true,
+      "matchCommandLine": true
+    }
+  },
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "chat.mcp.gallery.enabled": true,
+  "gitlens.ai.model": "vscode",
+  "gitlens.ai.vscode.model": "copilot:gpt-4.1",
 }
